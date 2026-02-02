@@ -17,7 +17,7 @@
   "author": "undefined",
   "license": "ISC",
   "devDependencies": {
-    "autoprefixer": "^10.4.20",
+    "autoprefixer": "^10.4.24",
     "browser-sync": "^3.0.3",
     "cssnano": "^7.0.6",
     "del": "^6.1.1",
